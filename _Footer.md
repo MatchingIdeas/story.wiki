@@ -1,0 +1,1 @@
+![organic footer](http://www.google.fr/url?source=imglanding&ct=img&q=http://www.rovolt.com/Tiggou/images/footer_jungle.png&sa=X&ei=6BtSVazQJ8voUu3kgKAI&ved=0CAkQ8wc&usg=AFQjCNE_eOWYq3QMrNMTbXkyWDaeiB29VA)
